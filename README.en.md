@@ -21,4 +21,4 @@ Profitability is an estimate: it assumes $200 of revenue per passenger and $5 of
    install.packages(c("shiny", "dplyr", "ggplot2", "plotly", "DT", "lubridate", "readxl", "tidyr", "scales"))
    ```
 2. Save the Excel file as `data/rutas_aerolinea.xlsx`, with a `flights` sheet and the columns `Origin`, `Destination`, `Flights`, `Passengers`, `Seats`, `Distance km` and `Fly Date`. It is not included.
-3. Run `shiny::runApp()`.
+3. Run `shiny::runApp("app.en.R")` for the app in English, or `shiny::runApp()` for Spanish.

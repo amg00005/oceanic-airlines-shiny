@@ -1,3 +1,5 @@
+[English](README.en.md) · **Español**
+
 <p align="center"><img src="assets/cabecera.svg" alt="Aviones recorriendo rutas" width="100%"></p>
 
 # Oceanic Airlines: análisis de rutas con Shiny
